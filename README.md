@@ -29,7 +29,6 @@ Worked on Digital Twin frameworks for urban mobility and planning with Dr. Nand 
 **BS in Data Science · Indian Institute of Technology Madras**  
 Student, diploma level.
 
-
 <picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./14-layout-7-h07-dark.svg" /><source media="(prefers-color-scheme: dark)" srcset="./4-layout-8-h08-dark.svg" /><source media="(max-width: 600px)" srcset="./7-layout-6-14-title-archive-mobile.svg" /><img src="./9-layout-5-13-title-archive.svg" width="100%" alt="04 Project Archive" /></picture>
 
 
